@@ -45,12 +45,12 @@ p {
 
 /* Card-Two: rotate slightly and scale */
 .card-two:hover {
-  transform: translateY(-10px) scale(1.05);
+  transform: rotate(3deg) scale(1.05);
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
 }
 
 /* Card-Three:skew and move up */
 .card-three:hover {
-  transform: translateY(-10px) skewX(-5deg);
+  transform: translateY(-8px) skewX(-5deg);
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
 }
